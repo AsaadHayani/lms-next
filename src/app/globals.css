@@ -1,0 +1,81 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  @apply bg-lime-200;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-lime-600;
+}
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-lime-700;
+}
+.bg-gradient {
+  @apply bg-linear-to-br from-lime-500 via-green-600 to-emerald-700;
+}
+.hover-bg {
+  @apply hover:bg-linear-to-tl from-lime-500 via-green-600 to-emerald-700;
+}
+.text-gradient {
+  @apply bg-linear-to-br from-lime-500 via-green-600 to-emerald-700 bg-clip-text text-transparent;
+}
+.my-border {
+  @apply border-2 border-lime-600;
+}
+input,
+textarea,
+select {
+  @apply border-2 border-lime-600 rounded-md px-4 py-2 focus:border-3 outline-0;
+}
+button,
+.my-btn {
+  @apply rounded-md py-2 px-4 cursor-pointer transition-transform duration-300 ease-in-out hover:bg-linear-to-bl hover:scale-95 disabled:opacity-60 disabled:cursor-not-allowed;
+}
+.scale-in {
+  @apply transition-transform duration-300 ease-in-out hover:scale-98;
+}
+.my-grid {
+  @apply grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4;
+}
+.dot {
+  @apply w-2 h-2 rounded-full bg-linear-to-br from-lime-500 via-green-600 to-emerald-700;
+}
+.img {
+  @apply object-fill h-20 w-20 rounded-full border-2 border-lime-600;
+}
+.text-modal {
+  @apply text-center text-xs text-gray-400;
+}
+.box-modal {
+  @apply absolute top-0 right-0 px-3 py-1 text-sm rounded-md text-white;
+}
+.checkbox,
+.radio {
+  @apply flex items-center justify-center gap-2 border border-lime-600 cursor-pointer rounded-full px-2 py-1;
+}
+option {
+  @apply text-white bg-slate-800;
+}
+.table {
+  @apply overflow-x-auto w-full border-2 border-lime-600 rounded-md;
+}
+table {
+  @apply w-full divide-y-2 divide-lime-600;
+}
+table tbody {
+  @apply text-center divide-y divide-lime-600;
+}
+table th,
+table td {
+  @apply p-2;
+}
+table tr:nth-child(even) {
+  @apply bg-[#0000002b] dark:bg-[#ffffff2b];
+}
+table tr:hover {
+  background-color: rgba(255, 255, 255, 0.15);
+  background-color: color-mix(in oklab, white 20%, transparent);
+}
